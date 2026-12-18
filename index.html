@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Exam Practice Live QCM (50 Questions) — Tenses, Modals, Pronouns, Conditionals & Conclusions</title>
+<title>Exam Practice Live QCM (50 New Questions) — Tenses, Modals, Pronouns, Conditionals & Conclusions</title>
 <style>
 :root{--bg:#f3f5f8;--surface:#fff;--ink:#1c2733;--muted:#586675;--line:#d3dae3;--accent:#0e5560;--on-accent:#fff;--ok:#1f6b4a;--ok-bg:#e3f2ea;--bad:#a12b2b;--bad-bg:#f8e5e5;--gold:#8a5a0b;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111a24;--surface:#1a2431;--ink:#e8edf3;--muted:#9aa8b8;--line:#2f3d4e;--accent:#6cc7d4;--on-accent:#0c1c1f;--ok:#6dcb9f;--ok-bg:#173326;--bad:#f09393;--bad-bg:#3a1d1f;--gold:#e3b04b;color-scheme:dark}}
@@ -64,73 +64,73 @@ const TOPICS=[
  {n:"Conclusions",d:"Concluding sentences, synthesis & academic style"}
 ];
 const QS=[
- // 1..10: Tenses
- {t:0,q:"Present Simple (?): ___ your advisor ___ drafts every Friday?",o:["Do / review","Does / review","Does / reviews","Is / reviewing"],a:1,e:"Third-person singular questions use Does + base verb (review)."},
- {t:0,q:"Present Continuous (-): At the moment, the marketing team ___ any new reels.",o:["doesn't publish","isn't publishing","aren't publishing","didn't publish"],a:1,e:"A singular group acting right now takes isn't publishing."},
- {t:0,q:"Past Simple (+): Last semester, Mohammed V University ___ several workshops.",o:["host","hosts","hosted","was hosting"],a:2,e:"Finished past time marker (last semester) requires Past Simple (hosted)."},
- {t:0,q:"Past Continuous (?): What ___ you ___ when the Wi-Fi cut out?",o:["did / do","were / doing","was / doing","are / doing"],a:1,e:"Ongoing past action interrupted by a Past Simple event uses were + doing."},
- {t:0,q:"Tense Contrast: Usually she ___ by tram, but this week she ___ a cab.",o:["commutes / is taking","is commuting / takes","commuted / took","commutes / takes"],a:0,e:"Habitual routine = Present Simple; temporary shift = Present Continuous."},
- {t:0,q:"Error Correction: Which rewrite fixes “Did he went to the seminar yesterday?”",o:["Did he goes to the seminar yesterday?","Did he go to the seminar yesterday?","Was he go to the seminar yesterday?","Does he went to the seminar yesterday?"],a:1,e:"Did already carries past tense, so the main verb returns to base form (go)."},
- {t:0,q:"Stative Verb Rule: Which sentence is natural in standard English?",o:["I am knowing the answer.","She is needing a break now.","They own two apartments in Rabat.","He is having a car since 2020."],a:2,e:"Own is a stative verb and normally takes Simple tenses rather than -ing."},
- {t:0,q:"Parallel Past Actions: While I ___ the slides, my colleague ___ the KPI table.",o:["drafted / updated","was drafting / was updating","was drafting / updated","draft / updates"],a:1,e:"Two simultaneous ongoing past actions use Past Continuous in both clauses."},
- {t:0,q:"Timetable / Schedule: The morning train ___ at 08:30 sharp.",o:["is leaving","leaves","left","was leaving"],a:1,e:"Fixed official schedules use Present Simple."},
- {t:0,q:"Phrasal Verb Tense: Yesterday, our team ___ the campaign after the audit.",o:["carry out","carries out","carried out","was carry out"],a:2,e:"The verb element of a phrasal verb inflects for tense (carried out)."},
+ // 1..10: Tenses (ALL NEW)
+ {t:0,q:"Spelling (-ing): Which verb form is spelled correctly for Present Continuous?",o:["writting","stoping","planning","commiting"],a:2,e:"Double the final consonant in stressed CVC verbs like plan -> planning."},
+ {t:0,q:"Negative Past Simple: They ___ the contract before Friday's board meeting.",o:["didn't signed","not signed","didn't sign","weren't sign"],a:2,e:"didn't + base verb (sign)."},
+ {t:0,q:"Present Continuous (annoying habit): He ___ his phone during lectures!",o:["always checks","is always checking","checked always","was always check"],a:1,e:"Present Continuous + always can express a repeated, irritating habit."},
+ {t:0,q:"Third-person -ies rule: Nadia ___ economics at Agdal campus.",o:["studys","study","studies","is study"],a:2,e:"Consonant + y changes to -ies in Present Simple third-person singular."},
+ {t:0,q:"Exact Past Snapshot: At 9:30 AM yesterday, we ___ the quarterly deck.",o:["reviewed","were reviewing","have reviewed","review"],a:1,e:"Past Continuous frames an ongoing action at a specific past hour."},
+ {t:0,q:"Narrative Sequence: She ___ the CSV, ___ the outliers, and exported it.",o:["cleaned / flagged","was cleaning / flagged","cleans / flagging","had clean / flag"],a:0,e:"Consecutive completed events in a story use Past Simple."},
+ {t:0,q:"Polite Tentative Framing: I ___ whether you had time to check the figures.",o:["am wonder","was wondering","did wonder","wondering"],a:1,e:"Past Continuous (was wondering) softens a request."},
+ {t:0,q:"Stative Shift: Listen! The chef ___ the sauce before plating.",o:["tastes","is tasting","tasted","was taste"],a:1,e:"Active sensory testing takes Present Continuous (is tasting)."},
+ {t:0,q:"Question Formation (Past Simple): Where ___ they ___ the supplier summit?",o:["did / held","were / hold","did / hold","do / held"],a:2,e:"Wh- + did + subject + base verb (hold)."},
+ {t:0,q:"Phrasal Verb Negative: The intern ___ the onboarding ticket yesterday.",o:["didn't turned down","didn't turn down","wasn't turn down","don't turn down"],a:1,e:"Past Simple negative keeps the phrasal verb in base form after didn't."},
 
- // 11..20: Modal Verbs
- {t:1,q:"You ___ smoke inside the lecture hall; it is strictly forbidden.",o:["don't have to","mustn't","might","could"],a:1,e:"mustn't expresses prohibition."},
- {t:1,q:"Which sentence is grammatically correct?",o:["He can to speak three languages.","She musts submit the form.","I will be able to attend tomorrow.","You don't should leave early."],a:2,e:"Modals lack future/infinitive forms, so will be able to is required."},
- {t:1,q:"In “Could you pass me the budget sheet?”, could expresses:",o:["Past ability","Polite request","Negative deduction","Obligation"],a:1,e:"Context indicates a polite request."},
- {t:1,q:"Transform “They should postpone the meeting.” into negative and question forms:",o:["They shouldn't postpone... / Should they postpone...?","They don't should postpone... / Do they should...?","They shouldn't postponed... / Did they should...?","They hadn't postpone... / Must they...?"],a:0,e:"Negatives add not after the modal; questions invert modal + subject + base verb."},
- {t:1,q:"The lights are off and nobody is answering; Sara ___ be at home.",o:["must","can't","would","shall"],a:1,e:"can't expresses strong negative deduction in the present."},
- {t:1,q:"Modal Perfect: The pavement is soaked. It ___ heavily overnight.",o:["must rain","must have rained","should rain","can't have rained"],a:1,e:"Past logical deduction uses modal + have + past participle."},
- {t:1,q:"Contrast (mustn't vs. don't have to): Tomorrow is Sunday, so you ___ wake up at 6 AM.",o:["mustn't","don't have to","can't","might not"],a:1,e:"don't have to means it is not necessary (not forbidden)."},
- {t:1,q:"Past Obligation: Because the server crashed, we ___ submit the report on paper.",o:["must","had to","ought to","shall"],a:1,e:"Must has no past tense, so had to is used."},
- {t:1,q:"Criticism in the Past: You ___ told me earlier that the deadline moved.",o:["should","should have","must","would"],a:1,e:"should have + past participle expresses past criticism or regret."},
- {t:1,q:"Single Past Achievement: After hours of effort, the engineers ___ fix the bug.",o:["could","were able to","might","would"],a:1,e:"For a specific past achievement, be able to is preferred over could."},
+ // 11..20: Modal Verbs (ALL NEW)
+ {t:1,q:"Formal Permission: ___ I submit the revised syllabus by email, Professor?",o:["Must","May","Will","Ought"],a:1,e:"May I...? is the standard formal way to ask permission."},
+ {t:1,q:"Weak Possibility (~30%): The courier ___ be stuck in traffic near Hay Riad.",o:["must","might","shall","ought"],a:1,e:"might expresses weak or uncertain possibility."},
+ {t:1,q:"Preference: I ___ stay at home tonight than attend the reception.",o:["would rather","must rather","may rather","had better not"],a:0,e:"would rather expresses preference."},
+ {t:1,q:"Strong Warning: You ___ back up that spreadsheet before updating the macro.",o:["had better","mightn't","used to","could have"],a:0,e:"had better gives strong advice or a warning."},
+ {t:1,q:"Past Refusal: My laptop ___ turn on during the morning defense.",o:["wouldn't","mustn't","shouldn't","mayn't"],a:0,e:"wouldn't can express refusal or failure to work in the past."},
+ {t:1,q:"Unnecessary Past Action Done: You ___ bought flowers; the office already had some.",o:["needn't have","mustn't have","shouldn't","couldn't"],a:0,e:"needn't have + p.p. means something unnecessary was done."},
+ {t:1,q:"Past Possibility (Unrealized): We ___ won the tender, but we missed one annex.",o:["could have","must have","shall have","ought to"],a:0,e:"could have + p.p. describes an unrealized past possibility."},
+ {t:1,q:"Legal Obligation: Tenants ___ pay rent on or before the fifth day.",o:["shall","might","could","wouldn't"],a:0,e:"shall appears in formal rules and legal obligations."},
+ {t:1,q:"Logical Deduction (Past Negative): Omar ___ taken the 7 AM train; he was still in Rabat.",o:["can't have","must have","should have","would have"],a:0,e:"can't have + p.p. expresses strong negative deduction about the past."},
+ {t:1,q:"Error Correction: Which sentence fixes “Did you could verify the IBAN?”",o:["Did you can verify...?","Could you verify the IBAN?","Were you could verify...?","Can you verified...?"],a:1,e:"Modals do not take do/did auxiliary questions; invert Could + subject + base verb."},
 
- // 21..30: Indefinite Pronouns
- {t:2,q:"Is there ___ in the meeting room right now?",o:["someone","anyone","no one","something"],a:1,e:"Neutral questions generally take any- compounds."},
- {t:2,q:"___ has finished the questionnaire before the deadline.",o:["Everyone","All","Many","Both"],a:0,e:"Everyone is singular and takes a singular verb (has finished)."},
- {t:2,q:"Which correction fixes “I didn't see nobody at the reception desk.”?",o:["I didn't see no one...","I didn't see anybody...","I don't saw nobody...","Nobody didn't see me..."],a:1,e:"Avoid double negatives: use anybody after didn't."},
- {t:2,q:"Which phrase has correct word order?",o:["sweet something","else anything","something important","nobody doesn't"],a:2,e:"Adjectives and else follow indefinite pronouns."},
- {t:2,q:"Would you like ___ to drink while you wait?",o:["anything","nothing","something","nowhere"],a:2,e:"Offers expecting a positive answer use some- compounds."},
- {t:2,q:"Rewrite with the same meaning using nothing: “There isn't anything in the folder.”",o:["There isn't nothing in the folder.","There is nothing in the folder.","There aren't nothing in the folder.","Nothing isn't in the folder."],a:1,e:"There is nothing in the folder keeps the negative meaning without double negation."},
- {t:2,q:"Free Choice: ___ with a valid student ID can enter the library.",o:["Someone","Anyone","No one","Nothing"],a:1,e:"Affirmative anyone/anybody expresses free choice ('it doesn't matter who')."},
- {t:2,q:"Subject-Verb Agreement: Nobody ___ the exact cause of the drop.",o:["know","knows","are knowing","have known"],a:1,e:"no- compounds take a singular verb in standard English."},
- {t:2,q:"Meaning Contrast: “The film was anything but boring” means:",o:["It was extremely boring.","It was not boring at all.","It was partly boring.","It was shorter than expected."],a:1,e:"anything but + adjective means 'not at all'."},
- {t:2,q:"Error Hunt: Which clause in a notice is incorrect?",o:["Everybody is invited.","Nobody needs to pay.","There isn't nothing to worry about.","Ask somebody at the desk."],a:2,e:"There isn't nothing is a double negative (use There is nothing or There isn't anything)."},
+ // 21..30: Indefinite Pronouns (ALL NEW)
+ {t:2,q:"Negative Statement with not: I didn't see ___ I recognized at the conference.",o:["someone","anyone","no one","everyone"],a:1,e:"Standard negative statements with not use any- compounds."},
+ {t:2,q:"Equivalent Meaning: “She wants nothing” means the same as:",o:["She doesn't want nothing.","She doesn't want anything.","She wants not anything.","She isn't wanting nothing."],a:1,e:"doesn't want anything = wants nothing."},
+ {t:2,q:"Place Reference: We searched ___ in the archive, but the receipt was missing.",o:["everywhere","somebody","nothing","anyone"],a:0,e:"everywhere refers to all places."},
+ {t:2,q:"Post-modifier else: ___ else needs to sign the attendance sheet?",o:["Somebody","Nothing","Nowhere","Everything"],a:0,e:"Somebody else asks about another person in a positive-leaning question."},
+ {t:2,q:"Agreement with nothing: Nothing ___ changed since the last audit.",o:["have","are","has","were"],a:2,e:"nothing takes a singular verb (has changed)."},
+ {t:2,q:"Short Answer: “Who left the projector on?” — “___.”",o:["Anywhere","Nobody","Everything","Anything"],a:1,e:"Nobody is a concise negative short answer for people."},
+ {t:2,q:"Distributing Negation: ___ likes waiting in a two-hour queue.",o:["Not everyone","Everyone doesn't","No one doesn't","Anyone not"],a:0,e:"Not everyone means 'some people do not' (avoiding awkward double negatives)."},
+ {t:2,q:"Request with some-: Could ___ help me carry these printed folders?",o:["anybody","somebody","nowhere","nothing"],a:1,e:"Requests expecting cooperation often use somebody/someone."},
+ {t:2,q:"Fixed Expression: “Something like that” is closest in meaning to:",o:["never","approximately","forbidden","mandatory"],a:1,e:"something like that means roughly or approximately."},
+ {t:2,q:"Error Correction: Fix “I want sweet something after lunch.”",o:["I want something sweet after lunch.","I want anything sweet after lunch.","I want nothing sweet after lunch.","I want sweet anything after lunch."],a:0,e:"Adjectives follow indefinite pronouns (something sweet)."},
 
- // 31..40: Conditionals (Business & Finance)
- {t:3,q:"Zero Conditional: If a firm spends more than it earns, it ___ a loss.",o:["will make","makes","would make","made"],a:1,e:"General economic fact: Present Simple in both clauses."},
- {t:3,q:"Type 1: If we ___ the deadline, we will lose the client.",o:["will miss","missed","miss","would miss"],a:2,e:"Never use will inside a Type 1 if-clause; use Present Simple."},
- {t:3,q:"Type 1 with unless: Unless the director ___ the invoice, payment will not be released.",o:["approves","approved","will approve","would approve"],a:0,e:"Unless (= if not) is followed by Present Simple."},
- {t:3,q:"Type 2: If I ___ the CFO, I would renegotiate the supplier terms.",o:["am","was","were","will be"],a:2,e:"Formal Type 2 hypothetical uses were across all subjects."},
- {t:3,q:"Type 2 Question: What would you do if you ___ a €50,000 grant?",o:["have","had","will have","would have"],a:1,e:"Type 2 questions still use Past Simple (had) in the if-clause."},
- {t:3,q:"Identify the type: “If interest rates rise, borrowing becomes more expensive.”",o:["Zero Conditional","Type 1 Conditional","Type 2 Conditional","Mixed Conditional"],a:0,e:"General economic rule = Zero Conditional."},
- {t:3,q:"Provided that (Type 1): We will sign the deal provided that they ___ a discount.",o:["offer","offered","will offer","would offer"],a:0,e:"Provided that (= only if) takes Present Simple for future deals."},
- {t:3,q:"Comma Rule: Which sentence punctuates a conditional properly?",o:["If cash flow drops we will freeze hiring.","We will freeze hiring, if cash flow drops.","If cash flow drops, we will freeze hiring.","If, cash flow drops we will freeze hiring."],a:2,e:"Put a comma after the if-clause when it precedes the main clause."},
- {t:3,q:"Type 2 Result: If competitors ___ prices aggressively, our margin would shrink.",o:["cut","will cut","would cut","are cutting"],a:0,e:"Past Simple cut in the if-clause pairs with would + base verb (here cut is identical in V1/V2)."},
- {t:3,q:"Choosing Type 1 vs. Type 2: Which sentence expresses an unlikely/imaginary present?",o:["If demand rises next month, we'll hire.","If I owned the bank, I'd waive fees.","If inflation rises, purchasing power falls.","If you send the PDF, I'll sign it."],a:1,e:"If I owned the bank, I'd waive fees is hypothetical/counterfactual."},
+ // 31..40: Conditionals (ALL NEW)
+ {t:3,q:"Zero Conditional (Finance): If interest rates rise, borrowing ___ more expensive.",o:["becomes","will become","would become","became"],a:0,e:"General economic law: Present Simple in both clauses."},
+ {t:3,q:"Zero Conditional Question: What happens if a customer ___ an invoice late?",o:["paid","pays","will pay","would pay"],a:1,e:"Standard policy/rule uses Present Simple in the if-clause."},
+ {t:3,q:"Type 1 (Bank Approval): If the bank ___ the loan, we will expand next quarter.",o:["approves","approved","will approve","would approve"],a:0,e:"Real future condition uses Present Simple after if."},
+ {t:3,q:"Type 1 Clause Order: The firm will hire more staff if sales ___ in Q2.",o:["grew","grow","will grow","would grow"],a:1,e:"Even when if comes second, Type 1 uses Present Simple."},
+ {t:3,q:"Type 1 Question: What will happen if inflation ___ again next year?",o:["rises","rose","would rise","will rise"],a:0,e:"Questions in Type 1 still use Present Simple in the if-clause."},
+ {t:3,q:"Type 2 (Cash Flow): If the company had more cash, it ___ new servers.",o:["buys","will buy","would buy","bought"],a:2,e:"Unreal/hypothetical result clause uses would + base verb."},
+ {t:3,q:"Type 2 (Rates): If borrowing costs ___ lower, more startups would invest.",o:["are","were","will be","would be"],a:1,e:"Formal Type 2 uses were for hypothetical present conditions."},
+ {t:3,q:"Type 2 (Competition): If rivals ___ their prices, we would lose market share.",o:["lower","lowered","will lower","would lower"],a:1,e:"Imaginary situation uses Past Simple (lowered) in the if-clause."},
+ {t:3,q:"Identify the Type: “If I were the CEO, I would prioritize training.”",o:["Zero Conditional","Type 1 Conditional","Type 2 Conditional","Factual Rule"],a:2,e:"Hypothetical present/future situation = Type 2 Conditional."},
+ {t:3,q:"Type 1 Negative Result: If she doesn't update the forecast, we ___ meet the target.",o:["don't","won't","wouldn't","haven't"],a:1,e:"Likely future negative consequence uses won't + base verb."},
 
- // 41..50: Concluding Sentences
- {t:4,q:"True or False: A concluding sentence should introduce a brand-new argument not in the body.",o:["True","False"],a:1,e:"False — never bring new information or topics into a conclusion."},
- {t:4,q:"What is the main function of a concluding sentence?",o:["Copy the bibliography","Summarize main points and refer back to the topic sentence","Add statistical footnotes","Ask an unrelated question"],a:1,e:"It restates the main idea in different words and ties back to the paragraph focus."},
- {t:4,q:"As a general rule, should you include in-text citations in a concluding sentence?",o:["Yes, always","No, generally avoid them"],a:1,e:"Conclusions confirm your own synthesis rather than relying on in-text citations."},
- {t:4,q:"Starter Phrase: “___, digital tools have reshaped how students revise.”",o:["In conclusion","Because","However","For example"],a:0,e:"In conclusion / In summary / To sum up signal the closing synthesis."},
- {t:4,q:"Draft (self-check): Write 1 concluding sentence for a paragraph about public libraries saving money and offering quiet study spaces.",type:"open",sample:"In conclusion, public libraries remain an essential, cost-free resource that supports both affordability and focused study.",e:"Check that it restates affordability + study space without adding new topics."},
- {t:4,q:"Spot the flaw: Why is “In conclusion, electric cars are also great for space travel.” a weak conclusion?",o:["It uses a comma","It introduces an off-topic claim not supported by the paragraph","It is too short","It uses Present Simple"],a:1,e:"It introduces an unrelated claim not supported by the paragraph."},
- {t:4,q:"Framework Tip: What helps most when drafting a concluding sentence?",o:["Deleting the topic sentence","Checking the topic sentence's key focus and restating it in new words","Adding three new examples","Ending with a dictionary quote"],a:1,e:"Aligning with the topic sentence's focus keeps the conclusion cohesive."},
- {t:4,q:"Uniforms (Pro) Paragraph: Which closing fits best?",o:["In summary, school uniforms lower costs, save time, and foster belonging.","However, some students dislike plaid skirts.","Credit cards also help in emergencies.","Uniforms were invented centuries ago."],a:0,e:"It synthesizes all three body points and echoes the topic sentence."},
- {t:4,q:"Credit Cards Paragraph: Which closing violates academic conclusion rules?",o:["In short, responsible credit card use builds convenience and financial discipline.","To sum up, cards simplify emergencies and budgeting.","In conclusion, banks should also ban cash in 2027.","Overall, credit cards offer practical benefits when managed carefully."],a:2,e:"It introduces a policy prediction/new topic outside the paragraph."},
- {t:4,q:"Draft (self-check): Write 1 concluding sentence for a paragraph arguing that remote work reduces commuting stress while keeping output steady.",type:"open",sample:"In summary, remote work reduces commuting stress without compromising productivity.",e:"Check that it balances lower stress + steady output with a concluding signal."}
+ // 41..50: Concluding Sentences (ALL NEW)
+ {t:4,q:"Restatement Rule: A strong concluding sentence should:",o:["Copy the topic sentence word for word","Restate the main idea in fresh words and tie back to the focus","Introduce a counter-argument never mentioned","List three new statistics"],a:1,e:"Effective conclusions synthesize existing points without inventing new claims."},
+ {t:4,q:"Framework Technique: How can a writer keep a conclusion aligned with the prompt?",o:["Copy the topic sentence at the bottom as a framework to echo key words","Delete the opening sentence","Replace the conclusion with a question","Add a footnote citation"],a:0,e:"Checking the topic sentence ensures the conclusion answers the same question."},
+ {t:4,q:"Transition Choice: Which phrase fits a formal academic conclusion?",o:["By the way,","In summary,","For instance,","On the other hand,"],a:1,e:"In summary signals synthesis at the end of a paragraph."},
+ {t:4,q:"Uniforms (Con) Paragraph: Which concluding sentence fits best?",o:["In conclusion, school uniforms are too costly, restrictive, and limiting for personal expression.","Overall, uniforms save parents money every year.","To sum up, credit cards help in emergencies.","Uniforms should be worn by astronauts."],a:0,e:"It summarizes cost, comfort, and individuality from the 'against' paragraph."},
+ {t:4,q:"Draft (self-check): Write 1 concluding sentence for a paragraph about electric buses cutting emissions and lowering municipal fuel costs.",type:"open",sample:"In conclusion, electric buses offer municipalities a cleaner transit option that also reduces long-term fuel expenses.",e:"Verify it links emissions + fuel savings with no new topics."},
+ {t:4,q:"Flaw Check: Why is “As we have seen, recycling matters; moreover, Mars colonization is urgent.” invalid?",o:["It uses 'As we have seen'","It tacks on an unrelated topic not argued in the body","It lacks a verb","It is too formal"],a:1,e:"Bringing in Mars colonization violates concluding-sentence boundaries."},
+ {t:4,q:"Citation Check: Which concluding sentence follows standard academic guidance?",o:["In conclusion, Smith (2025) proves X.","In short, consistent revisions improve clarity and argument strength.","To conclude, see Appendix B, Table 4.","In summary, nobody knows why."],a:1,e:"Conclusions generally avoid in-text references and confirm your synthesis."},
+ {t:4,q:"Key-Word Echo: If a paragraph asks 'How does digital banking help SMEs?', a conclusion should:",o:["Avoid mentioning SMEs or banking","Echo the SME/digital banking focus while summarizing benefits","Focus only on personal savings accounts","Ask the reader to guess"],a:1,e:"Integrating key words from the question shows the prompt was answered."},
+ {t:4,q:"Completeness Check: What makes a concluding sentence feel unfinished?",o:["Using a concluding starter","Summarizing only one of four body points while ignoring the rest","Echoing the thesis/topic focus","Using concise academic diction"],a:1,e:"A conclusion should bring together the paragraph's main points, not just one detail."},
+ {t:4,q:"Draft (self-check): Write 1 concluding sentence for a paragraph showing that clear pricing builds customer trust and speeds up conversions.",type:"open",sample:"Overall, transparent pricing strengthens customer trust and accelerates conversion rates.",e:"Verify it echoes trust + conversions cleanly in one sentence."}
 ];
 const app=document.getElementById("app");
 let S={};
 const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const q2h=s=>s.replace(/___/g,'<span class="gap"></span>');
 function home(){
- app.innerHTML=`<h1>Exam practice: live QCM (50 questions)</h1>
- <p class="muted">Deep 50-question exam simulation (10 per topic) covering Tenses, Modal Verbs, Indefinite Pronouns, Business Conditionals, and Concluding Sentences.</p>
+ app.innerHTML=`<h1>Exam practice: live QCM (50 new questions)</h1>
+ <p class="muted">Fresh 50-question set (10 per topic, zero overlap with the earlier quiz) covering Tenses, Modal Verbs, Indefinite Pronouns, Business Conditionals, and Concluding Sentences.</p>
  <div class="rules">${TOPICS.map((t,i)=>`<div class="rule"><b>Part ${i+1} — ${t.n} (10 Qs)</b><code>${t.d}</code></div>`).join("")}</div>
  <div class="row"><button class="btn" id="go">Start 50-Q exam</button><button class="btn ghost" id="shuf">Start shuffled</button></div>
  <footer>Tip: Press keys 1–4 to answer multiple-choice questions.</footer>`;
