@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Exam Practice Live QCM — Tenses, Modals, Pronouns, Conditionals & Conclusions</title>
+<title>Exam Practice Live QCM (50 Questions) — Tenses, Modals, Pronouns, Conditionals & Conclusions</title>
 <style>
 :root{--bg:#f3f5f8;--surface:#fff;--ink:#1c2733;--muted:#586675;--line:#d3dae3;--accent:#0e5560;--on-accent:#fff;--ok:#1f6b4a;--ok-bg:#e3f2ea;--bad:#a12b2b;--bad-bg:#f8e5e5;--gold:#8a5a0b;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111a24;--surface:#1a2431;--ink:#e8edf3;--muted:#9aa8b8;--line:#2f3d4e;--accent:#6cc7d4;--on-accent:#0c1c1f;--ok:#6dcb9f;--ok-bg:#173326;--bad:#f09393;--bad-bg:#3a1d1f;--gold:#e3b04b;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#111a24;--surface:#1a2431;--ink:#e8edf3;--muted:#9aa8b8;--line:#2f3d4e;--accent:#6cc7d4;--on-accent:#0c1c1f;--ok:#6dcb9f;--ok-bg:#173326;--bad:#f09393;--bad-bg:#3a1d1f;--gold:#e3b04b;color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.wrap{max-width:740px;margin:0 auto;padding:28px 20px 56px}
+.wrap{max-width:760px;margin:0 auto;padding:28px 20px 56px}
 h1,h2,.q{font-family:Georgia,Cambria,"Times New Roman",serif;font-weight:600}
 h1{font-size:2rem;line-height:1.2;margin:0 0 10px}
 h2{font-size:1.4rem;margin:0 0 8px}
@@ -29,7 +29,7 @@ button{cursor:pointer}
 .track span{display:block;height:100%;background:var(--accent);transition:width .25s}
 .meta{display:flex;justify-content:space-between;gap:12px;font-size:.9rem;color:var(--muted);flex-wrap:wrap}
 .tag{color:var(--gold);font-weight:600}
-.q{font-size:1.28rem;line-height:1.45;margin:14px 0 18px;padding-left:16px;border-left:4px solid var(--accent)}
+.q{font-size:1.25rem;line-height:1.45;margin:14px 0 18px;padding-left:16px;border-left:4px solid var(--accent)}
 .gap{display:inline-block;min-width:4.5em;border-bottom:2px solid var(--ink);margin:0 2px}
 .opts{display:grid;gap:10px}
 .opt{display:block;width:100%;text-align:left;background:var(--surface);color:var(--ink);border:1.5px solid var(--line);border-radius:8px;padding:12px 14px}
@@ -37,12 +37,12 @@ button{cursor:pointer}
 .opt.ok{border-color:var(--ok);background:var(--ok-bg)}
 .opt.bad{border-color:var(--bad);background:var(--bad-bg)}
 .opt:disabled{cursor:default;color:var(--ink)}
-textarea{width:100%;min-height:92px;padding:12px 14px;border-radius:8px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);resize:vertical;margin-bottom:12px}
+textarea{width:100%;min-height:96px;padding:12px 14px;border-radius:8px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);resize:vertical;margin-bottom:12px}
 .fb{margin:18px 0;padding:14px 16px;border-radius:8px;background:var(--surface);border:1.5px solid var(--line)}
 .fb.ok{border-color:var(--ok)}.fb.bad{border-color:var(--bad)}
 .fb strong.ok{color:var(--ok)}.fb strong.bad{color:var(--bad)}
 .score{font:600 3rem/1 Georgia,serif;color:var(--accent);margin:6px 0 4px}
-.bar{display:grid;grid-template-columns:11rem 1fr 3.5rem;gap:10px;align-items:center;margin:10px 0;font-size:.95rem}
+.bar{display:grid;grid-template-columns:11.5rem 1fr 3.8rem;gap:10px;align-items:center;margin:10px 0;font-size:.95rem}
 .bar div{height:9px;background:var(--line);border-radius:5px;overflow:hidden}
 .bar span{display:block;height:100%;background:var(--ok)}
 .miss{padding:12px 0;border-top:1px solid var(--line)}
@@ -50,65 +50,89 @@ textarea{width:100%;min-height:92px;padding:12px 14px;border-radius:8px;border:1
 .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 footer{margin-top:36px;font-size:.85rem;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){.track span{transition:none}}
-@media (max-width:540px){.bar{grid-template-columns:7.5rem 1fr 3rem}}
+@media (max-width:540px){.bar{grid-template-columns:7.5rem 1fr 3.4rem}}
 </style>
 </head>
 <body>
 <main class="wrap" id="app"></main>
 <script>
 const TOPICS=[
- {n:"Tenses",d:"Present & Past Simple / Continuous"},
- {n:"Modal Verbs",d:"Modals, semi-modals & modal perfect"},
- {n:"Pronouns",d:"Indefinite pronouns & agreement"},
- {n:"Conditionals",d:"Zero, Type 1 & Type 2 (Business)"},
- {n:"Conclusions",d:"Concluding sentences"}
+ {n:"Tenses",d:"Present & Past Simple / Continuous + Phrasal inflection"},
+ {n:"Modal Verbs",d:"Modals, semi-modals, deduction & modal perfect"},
+ {n:"Pronouns",d:"Indefinite pronouns, agreement, negatives & order"},
+ {n:"Conditionals",d:"Zero, Type 1 & Type 2 (Business & Finance)"},
+ {n:"Conclusions",d:"Concluding sentences, synthesis & academic style"}
 ];
 const QS=[
- // Part I: Tenses (0..5)
+ // 1..10: Tenses
  {t:0,q:"Present Simple (?): ___ your advisor ___ drafts every Friday?",o:["Do / review","Does / review","Does / reviews","Is / reviewing"],a:1,e:"Third-person singular questions use Does + base verb (review)."},
- {t:0,q:"Present Continuous (-): At the moment, the marketing team ___ any new reels.",o:["doesn't publish","isn't publishing","aren't publishing","didn't publish"],a:1,e:"A singular group/team acting right now takes isn't publishing."},
- {t:0,q:"Past Simple (+): Last semester, Mohammed V University ___ several workshops.",o:["host","hosts","hosted","was hosting"],a:2,e:"Completed past action with a finished time marker uses Past Simple (hosted)."},
- {t:0,q:"Past Continuous (?): What ___ you ___ when the Wi-Fi cut out?",o:["did / do","were / doing","was / doing","are / doing"],a:1,e:"Ongoing past background interrupted by a Past Simple event uses were + doing."},
- {t:0,q:"Tense Contrast: Usually she ___ by tram, but this week she ___ a cab.",o:["commutes / is taking","is commuting / takes","commuted / took","commutes / takes"],a:0,e:"Habitual routine = Present Simple (commutes); temporary shift = Present Continuous (is taking)."},
- {t:0,q:"Error Correction: Which rewrite fixes “Did he went to the seminar yesterday?”",o:["Did he goes to the seminar yesterday?","Did he go to the seminar yesterday?","Was he go to the seminar yesterday?","Does he went to the seminar yesterday?"],a:1,e:"Did already marks past tense, so the main verb returns to base form (go)."},
- // Part II: Modals (6..11)
- {t:1,q:"You ___ smoke inside the lecture hall; it is strictly forbidden.",o:["don't have to","mustn't","might","could"],a:1,e:"mustn't expresses prohibition (forbidden)."},
- {t:1,q:"Which sentence is grammatically correct?",o:["He can to speak three languages.","She musts submit the form.","I will be able to attend tomorrow.","You don't should leave early."],a:2,e:"Modals lack future/infinitive forms, so will be able to is used."},
- {t:1,q:"In “Could you pass me the budget sheet?”, could expresses:",o:["Past ability","Polite request","Negative deduction","Obligation"],a:1,e:"Context shows a polite request."},
+ {t:0,q:"Present Continuous (-): At the moment, the marketing team ___ any new reels.",o:["doesn't publish","isn't publishing","aren't publishing","didn't publish"],a:1,e:"A singular group acting right now takes isn't publishing."},
+ {t:0,q:"Past Simple (+): Last semester, Mohammed V University ___ several workshops.",o:["host","hosts","hosted","was hosting"],a:2,e:"Finished past time marker (last semester) requires Past Simple (hosted)."},
+ {t:0,q:"Past Continuous (?): What ___ you ___ when the Wi-Fi cut out?",o:["did / do","were / doing","was / doing","are / doing"],a:1,e:"Ongoing past action interrupted by a Past Simple event uses were + doing."},
+ {t:0,q:"Tense Contrast: Usually she ___ by tram, but this week she ___ a cab.",o:["commutes / is taking","is commuting / takes","commuted / took","commutes / takes"],a:0,e:"Habitual routine = Present Simple; temporary shift = Present Continuous."},
+ {t:0,q:"Error Correction: Which rewrite fixes “Did he went to the seminar yesterday?”",o:["Did he goes to the seminar yesterday?","Did he go to the seminar yesterday?","Was he go to the seminar yesterday?","Does he went to the seminar yesterday?"],a:1,e:"Did already carries past tense, so the main verb returns to base form (go)."},
+ {t:0,q:"Stative Verb Rule: Which sentence is natural in standard English?",o:["I am knowing the answer.","She is needing a break now.","They own two apartments in Rabat.","He is having a car since 2020."],a:2,e:"Own is a stative verb and normally takes Simple tenses rather than -ing."},
+ {t:0,q:"Parallel Past Actions: While I ___ the slides, my colleague ___ the KPI table.",o:["drafted / updated","was drafting / was updating","was drafting / updated","draft / updates"],a:1,e:"Two simultaneous ongoing past actions use Past Continuous in both clauses."},
+ {t:0,q:"Timetable / Schedule: The morning train ___ at 08:30 sharp.",o:["is leaving","leaves","left","was leaving"],a:1,e:"Fixed official schedules use Present Simple."},
+ {t:0,q:"Phrasal Verb Tense: Yesterday, our team ___ the campaign after the audit.",o:["carry out","carries out","carried out","was carry out"],a:2,e:"The verb element of a phrasal verb inflects for tense (carried out)."},
+
+ // 11..20: Modal Verbs
+ {t:1,q:"You ___ smoke inside the lecture hall; it is strictly forbidden.",o:["don't have to","mustn't","might","could"],a:1,e:"mustn't expresses prohibition."},
+ {t:1,q:"Which sentence is grammatically correct?",o:["He can to speak three languages.","She musts submit the form.","I will be able to attend tomorrow.","You don't should leave early."],a:2,e:"Modals lack future/infinitive forms, so will be able to is required."},
+ {t:1,q:"In “Could you pass me the budget sheet?”, could expresses:",o:["Past ability","Polite request","Negative deduction","Obligation"],a:1,e:"Context indicates a polite request."},
  {t:1,q:"Transform “They should postpone the meeting.” into negative and question forms:",o:["They shouldn't postpone... / Should they postpone...?","They don't should postpone... / Do they should...?","They shouldn't postponed... / Did they should...?","They hadn't postpone... / Must they...?"],a:0,e:"Negatives add not after the modal; questions invert modal + subject + base verb."},
  {t:1,q:"The lights are off and nobody is answering; Sara ___ be at home.",o:["must","can't","would","shall"],a:1,e:"can't expresses strong negative deduction in the present."},
- {t:1,q:"Modal Perfect: The pavement is soaked. It ___ heavily overnight.",o:["must rain","must have rained","should rain","can't have rained"],a:1,e:"Past logical deduction uses modal + have + past participle (must have rained)."},
- // Part III: Indefinite Pronouns (12..17)
- {t:2,q:"Is there ___ in the meeting room right now?",o:["someone","anyone","no one","something"],a:1,e:"Neutral questions normally take any- compounds (anyone)."},
+ {t:1,q:"Modal Perfect: The pavement is soaked. It ___ heavily overnight.",o:["must rain","must have rained","should rain","can't have rained"],a:1,e:"Past logical deduction uses modal + have + past participle."},
+ {t:1,q:"Contrast (mustn't vs. don't have to): Tomorrow is Sunday, so you ___ wake up at 6 AM.",o:["mustn't","don't have to","can't","might not"],a:1,e:"don't have to means it is not necessary (not forbidden)."},
+ {t:1,q:"Past Obligation: Because the server crashed, we ___ submit the report on paper.",o:["must","had to","ought to","shall"],a:1,e:"Must has no past tense, so had to is used."},
+ {t:1,q:"Criticism in the Past: You ___ told me earlier that the deadline moved.",o:["should","should have","must","would"],a:1,e:"should have + past participle expresses past criticism or regret."},
+ {t:1,q:"Single Past Achievement: After hours of effort, the engineers ___ fix the bug.",o:["could","were able to","might","would"],a:1,e:"For a specific past achievement, be able to is preferred over could."},
+
+ // 21..30: Indefinite Pronouns
+ {t:2,q:"Is there ___ in the meeting room right now?",o:["someone","anyone","no one","something"],a:1,e:"Neutral questions generally take any- compounds."},
  {t:2,q:"___ has finished the questionnaire before the deadline.",o:["Everyone","All","Many","Both"],a:0,e:"Everyone is singular and takes a singular verb (has finished)."},
- {t:2,q:"Which correction fixes “I didn't see nobody at the reception desk.”?",o:["I didn't see no one...","I didn't see anybody...","I don't saw nobody...","Nobody didn't see me..."],a:1,e:"Avoid double negatives: use anybody after didn't (or saw nobody)."},
- {t:2,q:"Which phrase has correct word order?",o:["sweet something","else anything","something important","nobody doesn't"],a:2,e:"Adjectives and else come after indefinite pronouns (something important)."},
- {t:2,q:"Would you like ___ to drink while you wait?",o:["anything","nothing","something","nowhere"],a:2,e:"Offers expecting a positive reply use some- compounds (something)."},
- {t:2,q:"Rewrite with the same meaning using nothing: “There isn't anything in the folder.”",o:["There isn't nothing in the folder.","There is nothing in the folder.","There aren't nothing in the folder.","Nothing isn't in the folder."],a:1,e:"There is nothing in the folder keeps the negative meaning without a double negative."},
- // Part IV: Conditionals (18..23)
- {t:3,q:"Zero Conditional: If a firm spends more than it earns, it ___ a loss.",o:["will make","makes","would make","made"],a:1,e:"General fact / rule: Present Simple in both clauses."},
+ {t:2,q:"Which correction fixes “I didn't see nobody at the reception desk.”?",o:["I didn't see no one...","I didn't see anybody...","I don't saw nobody...","Nobody didn't see me..."],a:1,e:"Avoid double negatives: use anybody after didn't."},
+ {t:2,q:"Which phrase has correct word order?",o:["sweet something","else anything","something important","nobody doesn't"],a:2,e:"Adjectives and else follow indefinite pronouns."},
+ {t:2,q:"Would you like ___ to drink while you wait?",o:["anything","nothing","something","nowhere"],a:2,e:"Offers expecting a positive answer use some- compounds."},
+ {t:2,q:"Rewrite with the same meaning using nothing: “There isn't anything in the folder.”",o:["There isn't nothing in the folder.","There is nothing in the folder.","There aren't nothing in the folder.","Nothing isn't in the folder."],a:1,e:"There is nothing in the folder keeps the negative meaning without double negation."},
+ {t:2,q:"Free Choice: ___ with a valid student ID can enter the library.",o:["Someone","Anyone","No one","Nothing"],a:1,e:"Affirmative anyone/anybody expresses free choice ('it doesn't matter who')."},
+ {t:2,q:"Subject-Verb Agreement: Nobody ___ the exact cause of the drop.",o:["know","knows","are knowing","have known"],a:1,e:"no- compounds take a singular verb in standard English."},
+ {t:2,q:"Meaning Contrast: “The film was anything but boring” means:",o:["It was extremely boring.","It was not boring at all.","It was partly boring.","It was shorter than expected."],a:1,e:"anything but + adjective means 'not at all'."},
+ {t:2,q:"Error Hunt: Which clause in a notice is incorrect?",o:["Everybody is invited.","Nobody needs to pay.","There isn't nothing to worry about.","Ask somebody at the desk."],a:2,e:"There isn't nothing is a double negative (use There is nothing or There isn't anything)."},
+
+ // 31..40: Conditionals (Business & Finance)
+ {t:3,q:"Zero Conditional: If a firm spends more than it earns, it ___ a loss.",o:["will make","makes","would make","made"],a:1,e:"General economic fact: Present Simple in both clauses."},
  {t:3,q:"Type 1: If we ___ the deadline, we will lose the client.",o:["will miss","missed","miss","would miss"],a:2,e:"Never use will inside a Type 1 if-clause; use Present Simple."},
  {t:3,q:"Type 1 with unless: Unless the director ___ the invoice, payment will not be released.",o:["approves","approved","will approve","would approve"],a:0,e:"Unless (= if not) is followed by Present Simple."},
  {t:3,q:"Type 2: If I ___ the CFO, I would renegotiate the supplier terms.",o:["am","was","were","will be"],a:2,e:"Formal Type 2 hypothetical uses were across all subjects."},
  {t:3,q:"Type 2 Question: What would you do if you ___ a €50,000 grant?",o:["have","had","will have","would have"],a:1,e:"Type 2 questions still use Past Simple (had) in the if-clause."},
- {t:3,q:"Identify the conditional type: “If interest rates rise, borrowing becomes more expensive.”",o:["Zero Conditional","Type 1 Conditional","Type 2 Conditional","Mixed Conditional"],a:0,e:"Economic general rule = Zero Conditional."},
- // Part V: Concluding Sentences (24..29)
- {t:4,q:"True or False: A concluding sentence should introduce a brand-new argument not in the body.",o:["True","False"],a:1,e:"False — never bring new information or topics into a concluding sentence."},
+ {t:3,q:"Identify the type: “If interest rates rise, borrowing becomes more expensive.”",o:["Zero Conditional","Type 1 Conditional","Type 2 Conditional","Mixed Conditional"],a:0,e:"General economic rule = Zero Conditional."},
+ {t:3,q:"Provided that (Type 1): We will sign the deal provided that they ___ a discount.",o:["offer","offered","will offer","would offer"],a:0,e:"Provided that (= only if) takes Present Simple for future deals."},
+ {t:3,q:"Comma Rule: Which sentence punctuates a conditional properly?",o:["If cash flow drops we will freeze hiring.","We will freeze hiring, if cash flow drops.","If cash flow drops, we will freeze hiring.","If, cash flow drops we will freeze hiring."],a:2,e:"Put a comma after the if-clause when it precedes the main clause."},
+ {t:3,q:"Type 2 Result: If competitors ___ prices aggressively, our margin would shrink.",o:["cut","will cut","would cut","are cutting"],a:0,e:"Past Simple cut in the if-clause pairs with would + base verb (here cut is identical in V1/V2)."},
+ {t:3,q:"Choosing Type 1 vs. Type 2: Which sentence expresses an unlikely/imaginary present?",o:["If demand rises next month, we'll hire.","If I owned the bank, I'd waive fees.","If inflation rises, purchasing power falls.","If you send the PDF, I'll sign it."],a:1,e:"If I owned the bank, I'd waive fees is hypothetical/counterfactual."},
+
+ // 41..50: Concluding Sentences
+ {t:4,q:"True or False: A concluding sentence should introduce a brand-new argument not in the body.",o:["True","False"],a:1,e:"False — never bring new information or topics into a conclusion."},
  {t:4,q:"What is the main function of a concluding sentence?",o:["Copy the bibliography","Summarize main points and refer back to the topic sentence","Add statistical footnotes","Ask an unrelated question"],a:1,e:"It restates the main idea in different words and ties back to the paragraph focus."},
- {t:4,q:"As a general rule, should you include in-text citations in a concluding sentence?",o:["Yes, always","No, generally avoid them"],a:1,e:"Conclusions should confirm your own synthesis rather than rely on in-text citations."},
- {t:4,q:"Complete with an appropriate concluding starter: “___, digital tools have reshaped how students revise.”",o:["In conclusion","Because","However","For example"],a:0,e:"In conclusion / In summary / To sum up signal the final wrap-up."},
+ {t:4,q:"As a general rule, should you include in-text citations in a concluding sentence?",o:["Yes, always","No, generally avoid them"],a:1,e:"Conclusions confirm your own synthesis rather than relying on in-text citations."},
+ {t:4,q:"Starter Phrase: “___, digital tools have reshaped how students revise.”",o:["In conclusion","Because","However","For example"],a:0,e:"In conclusion / In summary / To sum up signal the closing synthesis."},
  {t:4,q:"Draft (self-check): Write 1 concluding sentence for a paragraph about public libraries saving money and offering quiet study spaces.",type:"open",sample:"In conclusion, public libraries remain an essential, cost-free resource that supports both affordability and focused study.",e:"Check that it restates affordability + study space without adding new topics."},
- {t:4,q:"Spot the flaw: Why is “In conclusion, electric cars are also great for space travel.” a weak conclusion?",o:["It uses a comma","It introduces an off-topic claim not supported by the paragraph","It is too short","It uses Present Simple"],a:1,e:"It brings in unrelated information not discussed in the paragraph."}
+ {t:4,q:"Spot the flaw: Why is “In conclusion, electric cars are also great for space travel.” a weak conclusion?",o:["It uses a comma","It introduces an off-topic claim not supported by the paragraph","It is too short","It uses Present Simple"],a:1,e:"It introduces an unrelated claim not supported by the paragraph."},
+ {t:4,q:"Framework Tip: What helps most when drafting a concluding sentence?",o:["Deleting the topic sentence","Checking the topic sentence's key focus and restating it in new words","Adding three new examples","Ending with a dictionary quote"],a:1,e:"Aligning with the topic sentence's focus keeps the conclusion cohesive."},
+ {t:4,q:"Uniforms (Pro) Paragraph: Which closing fits best?",o:["In summary, school uniforms lower costs, save time, and foster belonging.","However, some students dislike plaid skirts.","Credit cards also help in emergencies.","Uniforms were invented centuries ago."],a:0,e:"It synthesizes all three body points and echoes the topic sentence."},
+ {t:4,q:"Credit Cards Paragraph: Which closing violates academic conclusion rules?",o:["In short, responsible credit card use builds convenience and financial discipline.","To sum up, cards simplify emergencies and budgeting.","In conclusion, banks should also ban cash in 2027.","Overall, credit cards offer practical benefits when managed carefully."],a:2,e:"It introduces a policy prediction/new topic outside the paragraph."},
+ {t:4,q:"Draft (self-check): Write 1 concluding sentence for a paragraph arguing that remote work reduces commuting stress while keeping output steady.",type:"open",sample:"In summary, remote work reduces commuting stress without compromising productivity.",e:"Check that it balances lower stress + steady output with a concluding signal."}
 ];
 const app=document.getElementById("app");
 let S={};
 const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const q2h=s=>s.replace(/___/g,'<span class="gap"></span>');
 function home(){
- app.innerHTML=`<h1>Exam practice: live QCM (30 questions)</h1>
- <p class="muted">Interactive practice covering Tenses, Modal Verbs, Indefinite Pronouns, Business Conditionals, and Concluding Sentences.</p>
- <div class="rules">${TOPICS.map((t,i)=>`<div class="rule"><b>Part ${i+1} — ${t.n}</b><code>${t.d}</code></div>`).join("")}</div>
- <div class="row"><button class="btn" id="go">Start 30-Q exam</button><button class="btn ghost" id="shuf">Start shuffled</button></div>
+ app.innerHTML=`<h1>Exam practice: live QCM (50 questions)</h1>
+ <p class="muted">Deep 50-question exam simulation (10 per topic) covering Tenses, Modal Verbs, Indefinite Pronouns, Business Conditionals, and Concluding Sentences.</p>
+ <div class="rules">${TOPICS.map((t,i)=>`<div class="rule"><b>Part ${i+1} — ${t.n} (10 Qs)</b><code>${t.d}</code></div>`).join("")}</div>
+ <div class="row"><button class="btn" id="go">Start 50-Q exam</button><button class="btn ghost" id="shuf">Start shuffled</button></div>
  <footer>Tip: Press keys 1–4 to answer multiple-choice questions.</footer>`;
  document.getElementById("go").onclick=()=>start(QS.map((_,i)=>i),false);
  document.getElementById("shuf").onclick=()=>start(sh(QS.map((_,i)=>i)),true);
@@ -160,11 +184,11 @@ function pick(k){
 function results(){
  const ids=S.ids,ok=ids.filter(i=>S.res[i]).length,miss=ids.filter(i=>!S.res[i]);
  const by=TOPICS.map((t,ti)=>{const a=ids.filter(i=>QS[i].t===ti);const c=a.filter(i=>S.res[i]).length;return a.length?{t,c,n:a.length}:null}).filter(Boolean);
- const msg=ok===ids.length?"Excellent — full marks across all 30 questions.":ok/ids.length>=.7?"Strong result. Review the flagged items below.":"Keep going: retry the missed questions to lock in the rules.";
+ const msg=ok===ids.length?"Excellent — full marks across all 50 questions.":ok/ids.length>=.7?"Strong result. Review the flagged items below.":"Keep going: retry the missed questions to lock in the rules.";
  app.innerHTML=`<h2>Your exam results</h2><div class="score">${ok} / ${ids.length}</div><p class="muted">${msg}</p>
  ${by.map(b=>`<div class="bar"><span>${b.t.n}</span><div><span style="width:${b.c/b.n*100}%"></span></div><span>${b.c}/${b.n}</span></div>`).join("")}
  ${miss.length?`<h2 style="margin-top:24px">To review</h2>${miss.map(i=>{const Q=QS[i];const ans=Q.type==="open"?Q.sample:Q.o[Q.a];return `<div class="miss"><p class="q">${q2h(Q.q)}</p><p><strong class="muted">Answer:</strong> ${ans}. ${Q.e}</p></div>`}).join("")}`:""}
- <div class="row">${miss.length?'<button class="btn" id="rm">Retry missed questions</button>':""}<button class="btn ghost" id="rs">Restart 30-Q exam</button></div>`;
+ <div class="row">${miss.length?'<button class="btn" id="rm">Retry missed questions</button>':""}<button class="btn ghost" id="rs">Restart 50-Q exam</button></div>`;
  const rm=document.getElementById("rm");if(rm)rm.onclick=()=>start(sh(miss),true);
  document.getElementById("rs").onclick=()=>start(QS.map((_,i)=>i),false);
 }
